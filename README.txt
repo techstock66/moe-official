@@ -1,0 +1,2 @@
+MOE official website v1 — static, no paid dependencies.
+Open index.html with assets folder next to it. For public hosting, upload index.html and assets/ to a static host such as GitHub Pages. No backend or account credentials required. Social URLs are constructed from the handles shown in the supplied Facebook screenshot; verify the destinations before publishing. The exact Facebook page URL was not supplied, so it is omitted rather than guessed. Part II and III videos are intentionally not included before public release. Update status labels after publication. 
